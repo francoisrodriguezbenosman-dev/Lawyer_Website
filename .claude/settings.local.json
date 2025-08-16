@@ -3,7 +3,9 @@
     "allow": [
       "Bash(rm:*)",
       "Bash(git add:*)",
-      "WebSearch"
+      "WebSearch",
+      "Bash(mv:*)",
+      "Bash(cp:*)"
     ],
     "defaultMode": "acceptEdits"
   }
